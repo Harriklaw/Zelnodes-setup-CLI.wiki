@@ -48,16 +48,22 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-u
     echo "logtimestamps=1" >> ~/.zelcash/zelcash.conf
     echo "txindex=1" >> ~/.zelcash/zelcash.conf
 
-    6. cd zelcash 
     7. ./zcutil/fetch-params.sh
 
+At this time , we ll use the bootstrap , for 
+accelerating dramatically the syncing time(you can find the lastest
+file on this site https://github.com/zelcash/zelcash/wiki/Bootstrap-for-ZelNodes):
+    
+    i. wget https://zelcore.io/zelcashbootstraptxindex.zip
+    ii. unzip zelcashbootstraptxindex.zip -d .zelcash
+    
     8. ./src/zelcashd Allow the daemon time to sync.
 
     9. ./src/zelcash-cli stop
 
 ***
-### Make sure that evey time you change a file, daemon is NOT running
-use
+### Make sure that evevy time you change a file, daemon is NOT running
+Use
 
       ./zelcashd
 

@@ -57,7 +57,9 @@ file on this site https://github.com/zelcash/zelcash/wiki/Bootstrap-for-ZelNodes
     i. wget https://zelcore.io/zelcashbootstraptxindex.zip
     ii. unzip zelcashbootstraptxindex.zip -d .zelcash
     
-    8. ./src/zelcashd Allow the daemon time to sync.
+    8. ./src/zelcashd 
+
+Allow the daemon time to sync.
 
     9. ./src/zelcash-cli stop
 
@@ -74,8 +76,10 @@ for starting daemon and
 for stopping the daemon
 
 ***
+## Skip steps 10-16 if you prefer zelmate or zelcore as control wallet
 
-## On your control wallet run on a new terminal:
+## For setup using cli as control wallet,follow 10-16
+#On your control wallet run on a new terminal:
 
     10.  cd zelcash
     11.  ./src/zelcash-cli createzelnodekey

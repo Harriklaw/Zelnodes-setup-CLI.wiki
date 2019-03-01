@@ -118,12 +118,12 @@ There are spaces between the brackets. Call your [ZelnodeName] anything you want
 
 same as 14 and 15 use the arrow to go down and copy/paste: 
 
-  rpcuser=type an random long username 
-  rpcpassword=type a long pass 
-  rpcallowip=127.0.0.1 server=1 
-  daemon=1 
-  txindex=1 
-  logtimestamps=1 
+   rpcuser=type an random long username 
+   rpcpassword=type a long pass 
+   rpcallowip=127.0.0.1 server=1 
+   daemon=1 
+   txindex=1 
+   logtimestamps=1 
    maxconnections=256
 
 * press ctrl+x, y, enter to save and exit
@@ -142,9 +142,9 @@ Continue with,
 using the arrow move below the last line and copy/paste this:
 
     20. zelnode=1 
-     zelnodeprivkey=your key from step 1
-     externalip=your server/vps ip 
-     bind=your server/vps ip
+    zelnodeprivkey=your key from step 1
+    externalip=your server/vps ip 
+    bind=your server/vps ip
 
 Save and close the file, .
 Launch daemon again:

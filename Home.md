@@ -157,7 +157,7 @@ Next step is to install sysbenchmark as a
 requirement for running the zeldaemon properly on zelnode
 
     22. curl -s https://packagecloud.io/install/repositories/akopytov/sysbench/script.deb.sh | sudo bash
-   sudo apt install sysbench
+    sudo apt install sysbench
 
 ***
 *On the control wallet, run the command 

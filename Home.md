@@ -55,7 +55,7 @@ accelerating dramatically the syncing time(you can find the lastest
 file on this site https://github.com/zelcash/zelcash/wiki/Bootstrap-for-ZelNodes):
     
     i. wget https://zelcore.io/zelcashbootstraptxindex.zip
-    ii. unzip zelcashbootstraptxindex.zip -d .zelcash
+    ii. unzip zelcashbootstraptxindex.zip -d ~/.zelcash
     
     8. ./src/zelcashd 
 

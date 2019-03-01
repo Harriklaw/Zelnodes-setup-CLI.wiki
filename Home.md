@@ -59,10 +59,10 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-u
 
 ***
 
-* On your control wallet run on a new terminal*:
+  *On your control wallet run on a new terminal:
 
-    10. cd zelcash
-    11. ./src/zelcash-cli createzelnodekey
+    10.  cd zelcash
+    11.  ./src/zelcash-cli createzelnodekey
 
 make sure you store this key
     

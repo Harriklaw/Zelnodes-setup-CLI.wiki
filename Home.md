@@ -115,16 +115,17 @@ same as 14 and 15 use the arrow to go down and copy/paste:
     bind=your server/vps ip
 
 Save and close the file, .
- 
-21. cd zelcash 
+Launch daemon again:
 
-22. ./src/zelcashd 
+   21. cd zelcash 
+
+   22. ./src/zelcashd 
 
 ***
 
 *On the control wallet, run the command 
    
-   23.   zelcash-cli startzelnode alias false [ZelnodeName].
+   23.  zelcash-cli startzelnode alias false [ZelnodeName].
 
 ***
     I f everything was successful, you should see:
@@ -145,9 +146,10 @@ Save and close the file, .
 
 On the ZelNode daemon, run the command 
 
-   24.   ./src/zelcash-cli startzelnode local false
+    24.  ./src/zelcash-cli startzelnode local false
 
 or
-      ./src/zelcash-cli getzelnodestatus
-. You should see a successful response.
+
+    25.  ./src/zelcash-cli getzelnodestatus
+You should see a successful response.
 

@@ -162,7 +162,7 @@ requirement for running the zeldaemon properly on zelnode
 ***
 *On the control wallet, run the command 
    
-     23. zelcash-cli startzelnode alias false [ZelnodeName].
+     23. ./src/zelcash-cli startzelnode alias false [ZelnodeName].
 
 ***
 

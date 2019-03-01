@@ -1,5 +1,7 @@
-Zelnodes-setup-CLI
+### Zelnodes-setup-CLI
 How to setup zelnodes on linux using cli
+
+***
 
 For clear ubuntu 16 (both Zelnode and Control)
 
@@ -10,6 +12,8 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubunt
 and how to make a firewall setup:
 
 https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu-16-04
+
+***
 
 1. First build and run on Control (after the intallation follow the exact same instructions for your Zelnode steps 1-9):
 
@@ -54,6 +58,8 @@ zlib1g-dev wget curl bsdmainutils automake
 
     9. ./src/zelcash-cli stop
 
+***
+
 * On your control wallet run on a new terminal*:
 
     10. cd zelcash
@@ -79,8 +85,10 @@ adding ZelNode details from Steps 1 and 4. [ZelnodeName] [ZelNode IP address:por
 
     same as 14 and 15 use the arrow to go down and copy/paste: rpcuser=type an random long username rpcpassword=type a long pass rpcallowip=127.0.0.1 server=1 daemon=1 txindex=1 logtimestamps=1 maxconnections=256
 
+   
    17. press ctrl+x, y, enter to save and exit
 
+***
     * on the vps server assuning that we built and run the zelcashd use the command (if we are already in zelcash folder- starts with ~/zelcash#) cd (Now starts with ~#) (if we run the daemon) 
      ./src/zelcash-cli stop
 

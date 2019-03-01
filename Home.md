@@ -16,11 +16,11 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-u
 ***
  First build and run on Control (after the intallation follow the exact same instructions for your Zelnode steps 1-9):
 
-   1.  sudo apt-get update && apt-get upgrade -y
+   1. sudo apt-get update && apt-get upgrade -y
 
  Copy these separate lines
  
-  2.  sudo apt-get install build-essential pkg-config libc6-dev m4 g++-multilib
+   2. sudo apt-get install build-essential pkg-config libc6-dev m4 g++-multilib
       sudo apt-get install autoconf libtool ncurses-dev unzip git python python-zmq
       sudo apt-get install zlib1g-dev wget curl bsdmainutils automake
 

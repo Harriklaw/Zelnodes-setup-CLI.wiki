@@ -5,7 +5,7 @@
 
 For clear ubuntu 16 (both Zelnode and Control)
 
-### We highly recommend to follow these instructions how to make ssh key pairs and create new sudo user. Use the new sudo user for installation, managment and running the zelnodes.
+### We highly recommend to follow these instructions how to make ssh key pairs and create new sudo user. Use the new sudo user for installation, management and running the zelnodes.
 
 https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04
 
@@ -14,7 +14,7 @@ https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubunt
 https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu-16-04
 
 ***
- First build and run on Control (after the intallation follow the exact same instructions for your Zelnode steps 1-9):
+ First build and run on Control (after the installation follow the exact same instructions for your Zelnode steps 1-9):
 
     1. sudo apt-get update && apt-get upgrade -y
 
@@ -51,7 +51,7 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-u
     7. ./zcutil/fetch-params.sh
 
 At this time , we ll use the bootstrap , for 
-accelerating dramatically the syncing time(you can find the lastest
+accelerating dramatically the syncing time(you can find the latest
 file on this site https://github.com/zelcash/zelcash/wiki/Bootstrap-for-ZelNodes):
     
     i. wget https://zelcore.io/zelcashbootstraptxindex.zip
@@ -64,7 +64,7 @@ Allow the daemon time to sync.
     9. ./src/zelcash-cli stop
 
 ***
-### Make sure that evevy time you change a file, daemon is NOT running
+### Make sure that every time you change a file, daemon is NOT running
 Use
 
       ./zelcashd

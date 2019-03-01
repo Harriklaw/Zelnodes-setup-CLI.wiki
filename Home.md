@@ -1,15 +1,15 @@
 ### Zelnodes-setup-CLI
-How to setup zelnodes on linux using cli
+#How to setup zelnodes on linux using cli
 
 ***
 
 For clear ubuntu 16 (both Zelnode and Control)
 
-We highly recommend to follow these instructions how to make ssh key pairs and create new sudo user. Use the new sudo user for installation, managment and running the zelnodes.
+###We highly recommend to follow these instructions how to make ssh key pairs and create new sudo user. Use the new sudo user for installation, managment and running the zelnodes.
 
 https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04
 
-and how to make a firewall setup:
+###and how to make a firewall setup:
 
 https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu-16-04
 
@@ -24,10 +24,10 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-u
        sudo apt-get install autoconf libtool ncurses-dev unzip git python python-zmq
        sudo apt-get install zlib1g-dev wget curl bsdmainutils automake
 
-    2. git clone https://github.com/zelcash/zelcash.git
-    3. cd zelcash
+    3. git clone https://github.com/zelcash/zelcash.git
+    4. cd zelcash
 
-    4. ./zcutil/build.sh -j$(nproc)
+    5. ./zcutil/build.sh -j$(nproc)
 
     5. mkdir ~/.zelcash
     echo "rpcuser=username" >> ~/.zelcash/zelcash.conf
@@ -57,17 +57,18 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-u
 
 ***
 
-  *On your control wallet run on a new terminal:
+##On your control wallet run on a new terminal:
 
     10.  cd zelcash
     11.  ./src/zelcash-cli createzelnodekey
 
-make sure you store this key
+#make sure you store this key
 Then:
     
     12.  ./src/zelcash-cli getnewaddress
 
-Transfer your collateral for your desired tier of ZelNode to the address generated in Step 2.Send the exact ammount of zel(eg 10k,25k or100k). Triple check the receiving address. We cannot help you if you transfer funds to the wrong address. in that phase you should be able to use the swing wallet gui for making txs. Once your transfer is confirmed (check the address at ZelCash Testnet Explorer, needs 2 confirmations minimum), use your control wallet to run the command -new terminal:
+Transfer your collateral for your desired tier of ZelNode to the address generated in Step 2.
+Send the exact ammount of zel(eg 10k,25k or100k). Triple check the receiving address. We cannot help you if you transfer funds to the wrong address. in that phase you should be able to use the swing wallet gui for making txs. Once your transfer is confirmed (check the address at ZelCash Explorer, needs 2 confirmations minimum), use your control wallet to run the command -new terminal:
 
     13. sudo nano ~/.zelcash/zelnode.conf
 
@@ -77,13 +78,13 @@ Using the arrows move below the last line and Now copy/paste this command to you
 
 adding ZelNode details from Steps 1 and 4. [ZelnodeName] [ZelNode IP address:port] [priv key from Step 1] [ZelNode output from Step 4] [Tx output digit from Step4] There are spaces between the brackets. Call your [ZelnodeName] anything you want.
 
-   15.  press [ctrl+x, y, enter ]to save and exit
+   14.  press [ctrl+x, y, enter ]to save and exit
 
 ***
 
-   *On your control wallet: 
+#On your control wallet: 
    
-   16.  sudo nano ~/.zelcash/zelcash.conf
+   15.  sudo nano ~/.zelcash/zelcash.conf
 
 same as 14 and 15 use the arrow to go down and copy/paste: 
    rpcuser=type an random long username 
@@ -95,10 +96,11 @@ same as 14 and 15 use the arrow to go down and copy/paste:
    maxconnections=256
 
    
-   17. press ctrl+x, y, enter to save and exit
+   16. press ctrl+x, y, enter to save and exit
 
 ***
-*on the vps server assuning that we built and run the zelcashd use the command (if we are already in zelcash folder- starts with ~/zelcash#) cd (Now starts with ~#) (if we run the daemon) 
+
+#on the vps server assuning that we built and run the zelcashd use the command (if we are already in zelcash folder- starts with ~/zelcash#) cd (Now starts with ~#) (if we run the daemon) 
     17. ./src/zelcash-cli stop
 
     18. sudo apt-get install nano
@@ -142,7 +144,7 @@ Launch daemon again:
 
 ***
 
-On the ZelNode daemon, run the command 
+#On the ZelNode daemon, run the command 
 
     24.  ./src/zelcash-cli startzelnode local false
 

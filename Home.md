@@ -54,7 +54,7 @@ zlib1g-dev wget curl bsdmainutils automake
 
     9. ./src/zelcash-cli stop
 
-* On your control wallet run on a new terminal:
+* On your control wallet run on a new terminal*:
 
     10. cd zelcash
     11. ./src/zelcash-cli createzelnodekey

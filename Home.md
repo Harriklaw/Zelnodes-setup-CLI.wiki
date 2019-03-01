@@ -111,8 +111,7 @@ same as 14 and 15 use the arrow to go down and copy/paste:
    logtimestamps=1 
    maxconnections=256
 
-   
-   *press ctrl+x, y, enter to save and exit
+* press ctrl+x, y, enter to save and exit
 
 ***
 
@@ -143,10 +142,11 @@ Launch daemon again:
 
 *On the control wallet, run the command 
    
-   23.  zelcash-cli startzelnode alias false [ZelnodeName].
+     23. zelcash-cli startzelnode alias false [ZelnodeName].
 
 ***
-    I f everything was successful, you should see:
+
+If everything was successful, you should see:
 
 "overall": "Successfully started 1 zelnodes, failed to start 0, total 1",
 
@@ -162,7 +162,7 @@ Launch daemon again:
 
 ***
 
-#On the ZelNode daemon, run the command 
+# On the ZelNode daemon, run the command 
 
     24.  ./src/zelcash-cli startzelnode local false
 

@@ -98,9 +98,9 @@ There are spaces between the brackets. Call your [ZelnodeName] anything you want
 
 ***
 
-# On your control wallet: 
+# On your control wallet, run: 
    
-   16.  sudo nano ~/.zelcash/zelcash.conf
+   16. sudo nano ~/.zelcash/zelcash.conf
 
 same as 14 and 15 use the arrow to go down and copy/paste: 
    rpcuser=type an random long username 
@@ -112,30 +112,32 @@ same as 14 and 15 use the arrow to go down and copy/paste:
    maxconnections=256
 
    
-   16. press ctrl+x, y, enter to save and exit
+   *press ctrl+x, y, enter to save and exit
 
 ***
 
-# on the vps server assuning that we built and run the zelcashd use the command (if we are already in zelcash folder- starts with ~/zelcash#) cd (Now starts with ~#) (if we run the daemon) 
+# On the vps server assuming that we built and run the zelcashd use the command 
+
     17. ./src/zelcash-cli stop
+Continue with,
 
     18. sudo apt-get install nano
 
     19. sudo nano ~/.zelcash/zelcash.conf
 
-    20. using the arrow move below the last line and copy/paste this:
+using the arrow move below the last line and copy/paste this:
 
-    zelnode=1 
-    zelnodeprivkey=your key from step 1
-    externalip=your server/vps ip 
-    bind=your server/vps ip
+   20. zelnode=1 
+       zelnodeprivkey=your key from step 1
+       externalip=your server/vps ip 
+       bind=your server/vps ip
 
 Save and close the file, .
 Launch daemon again:
 
-   21. cd zelcash 
+    21. cd zelcash 
 
-   22. ./src/zelcashd 
+    22. ./src/zelcashd 
 
 ***
 

@@ -160,7 +160,7 @@ requirement for running the zeldaemon properly on zelnode
     sudo apt install sysbench
 
 ***
-*On the control wallet, run the command 
+* On the control wallet, run the command 
    
      23. ./src/zelcash-cli startzelnode alias false [ZelnodeName].
 

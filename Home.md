@@ -127,10 +127,10 @@ Continue with,
 
 using the arrow move below the last line and copy/paste this:
 
-   20. zelnode=1 
-       zelnodeprivkey=your key from step 1
-       externalip=your server/vps ip 
-       bind=your server/vps ip
+    20. zelnode=1 
+        zelnodeprivkey=your key from step 1
+        externalip=your server/vps ip 
+        bind=your server/vps ip
 
 Save and close the file, .
 Launch daemon again:

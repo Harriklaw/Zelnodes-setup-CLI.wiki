@@ -5,7 +5,7 @@
 
 For clear ubuntu 16 (both Zelnode and Control)
 
-###We highly recommend to follow these instructions how to make ssh key pairs and create new sudo user. Use the new sudo user for installation, managment and running the zelnodes.
+### We highly recommend to follow these instructions how to make ssh key pairs and create new sudo user. Use the new sudo user for installation, managment and running the zelnodes.
 
 https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04
 

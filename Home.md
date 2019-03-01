@@ -70,16 +70,17 @@ for stopping the daemon
     10.  cd zelcash
     11.  ./src/zelcash-cli createzelnodekey
 
-# make sure you store this key
+make sure you store this key
 Then:
     
     12.  ./src/zelcash-cli getnewaddress
 
 Transfer your collateral for your desired tier of ZelNode to the address generated in Step 2.
 Send the exact ammount of zel(eg 10k,25k or100k). Triple check the receiving address. We cannot help you if you transfer funds to the wrong address. in that phase you should be able to use the swing wallet gui for making txs. Once your transfer is confirmed (check the address at ZelCash Explorer, needs 2 confirmations minimum
-    
+Run    
     13. ./src/zelcash-cli getzelnodeoutputs
-this txid, store it.
+this is the txid, store it
+(make sure you copy every digit because there is an extra digit in the end).
 
 Use your control wallet to run the command -new terminal:
     14. sudo nano ~/.zelcash/zelnode.conf
@@ -90,6 +91,7 @@ Using the arrows move below the last line and Now copy/paste this command to you
 
 adding ZelNode details from Steps 11 and 14. 
 * [ZelnodeName] [ZelNode IP address:port] [priv key from Step 11] [ZelNode output from Step 14] [Tx output digit from Step14]
+
 There are spaces between the brackets. Call your [ZelnodeName] anything you want.
 
    15.  press [ctrl+x, y, enter ]to save and exit
@@ -98,7 +100,7 @@ There are spaces between the brackets. Call your [ZelnodeName] anything you want
 
 # On your control wallet: 
    
-   15.  sudo nano ~/.zelcash/zelcash.conf
+   16.  sudo nano ~/.zelcash/zelcash.conf
 
 same as 14 and 15 use the arrow to go down and copy/paste: 
    rpcuser=type an random long username 

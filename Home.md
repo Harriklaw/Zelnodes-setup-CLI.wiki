@@ -149,12 +149,19 @@ using the arrow move below the last line and copy/paste this:
 Save and close the file, .
 Launch daemon again:
 
-    21. cd zelcash 
-
-    22. ./src/zelcashd 
+    21. ./src/zelcashd 
 
 ***
 
+Next step is to install sysbenchmark as a 
+requirement for running the zeldaemon properly on zelnode
+
+
+ 22. curl -s https://packagecloud.io/install/repositories/akopytov/sysbench/script.deb.sh | sudo bash
+    -----
+    sudo apt install sysbench
+
+***
 *On the control wallet, run the command 
    
      23. zelcash-cli startzelnode alias false [ZelnodeName].

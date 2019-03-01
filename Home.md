@@ -65,24 +65,28 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-u
     11.  ./src/zelcash-cli createzelnodekey
 
 make sure you store this key
+Then:
     
     12.  ./src/zelcash-cli getnewaddress
 
-    Transfer your collateral for your desired tier of ZelNode to the address generated in Step 2.Send the exact ammount of zel(eg 10k,25k or100k). Triple check the receiving address. We cannot help you if you transfer funds to the wrong address. in that phase you should be able to use the swing wallet gui for making txs. Once your transfer is confirmed (check the address at ZelCash Testnet Explorer, needs 2 confirmations minimum), use your control wallet to run the command -new terminal:
+Transfer your collateral for your desired tier of ZelNode to the address generated in Step 2.Send the exact ammount of zel(eg 10k,25k or100k). Triple check the receiving address. We cannot help you if you transfer funds to the wrong address. in that phase you should be able to use the swing wallet gui for making txs. Once your transfer is confirmed (check the address at ZelCash Testnet Explorer, needs 2 confirmations minimum), use your control wallet to run the command -new terminal:
 
     13. sudo nano ~/.zelcash/zelnode.conf
 
-    14. using the arrow move below the last line and Now copy/paste this command to your last open terminal(using ctrl+shft+v to paste to terminal):
+Using the arrows move below the last line and Now copy/paste this command to your last open terminal(using ctrl+shft+v to paste to terminal):
 
-ZelNode1 168.104.100.190:16125 1234567890H9sA5ArE5Y9rrrrgAfRtKLYUp 13c385119f135c215a2bef7de37b534f1ac27f4d0f23c105d8ee431f9b797105 0
+     ZelNode1 168.104.100.190:16125 1234567890H9sA5ArE5Y9rrrrgAfRtKLYUp 13c385119f135c215a2bef7de37b534f1ac27f4d0f23c105d8ee431f9b797105 0
 
 adding ZelNode details from Steps 1 and 4. [ZelnodeName] [ZelNode IP address:port] [priv key from Step 1] [ZelNode output from Step 4] [Tx output digit from Step4] There are spaces between the brackets. Call your [ZelnodeName] anything you want.
 
    15.  press [ctrl+x, y, enter ]to save and exit
-*  16. (control wallet) 
-    sudo nano ~/.zelcash/zelcash.conf
 
-    same as 14 and 15 use the arrow to go down and copy/paste: rpcuser=type an random long username rpcpassword=type a long pass rpcallowip=127.0.0.1 server=1 daemon=1 txindex=1 logtimestamps=1 maxconnections=256
+***
+
+   (control wallet) 
+    16.  sudo nano ~/.zelcash/zelcash.conf
+
+same as 14 and 15 use the arrow to go down and copy/paste: rpcuser=type an random long username rpcpassword=type a long pass rpcallowip=127.0.0.1 server=1 daemon=1 txindex=1 logtimestamps=1 maxconnections=256
 
    
    17. press ctrl+x, y, enter to save and exit

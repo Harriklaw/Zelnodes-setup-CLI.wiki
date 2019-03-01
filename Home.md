@@ -58,9 +58,13 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-u
 ***
 ### Make sure that evey time you change a file, daemon is NOT running
 use
-    ./zelcashd
+
+      ./zelcashd
+
 for starting daemon and
-   ./zelcash-cli stop
+
+     ./zelcash-cli stop
+
 for stopping the daemon
 
 ***
@@ -103,13 +107,14 @@ There are spaces between the brackets. Call your [ZelnodeName] anything you want
    16. sudo nano ~/.zelcash/zelcash.conf
 
 same as 14 and 15 use the arrow to go down and copy/paste: 
-   rpcuser=type an random long username 
-   rpcpassword=type a long pass 
-   rpcallowip=127.0.0.1 server=1 
-   daemon=1 
-   txindex=1 
-   logtimestamps=1 
-   maxconnections=256
+
+      rpcuser=type an random long username 
+      rpcpassword=type a long pass 
+      rpcallowip=127.0.0.1 server=1 
+      daemon=1 
+      txindex=1 
+      logtimestamps=1 
+      maxconnections=256
 
 * press ctrl+x, y, enter to save and exit
 

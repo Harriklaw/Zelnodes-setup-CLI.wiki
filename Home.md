@@ -83,31 +83,34 @@ adding ZelNode details from Steps 1 and 4. [ZelnodeName] [ZelNode IP address:por
 
 ***
 
-   (control wallet) 
-    16.  sudo nano ~/.zelcash/zelcash.conf
+   *On your control wallet: 
+   
+   16.  sudo nano ~/.zelcash/zelcash.conf
 
-same as 14 and 15 use the arrow to go down and copy/paste: rpcuser=type an random long username rpcpassword=type a long pass rpcallowip=127.0.0.1 server=1 daemon=1 txindex=1 logtimestamps=1 maxconnections=256
+same as 14 and 15 use the arrow to go down and copy/paste: 
+   rpcuser=type an random long username 
+   rpcpassword=type a long pass 
+   rpcallowip=127.0.0.1 server=1 
+   daemon=1 
+   txindex=1 
+   logtimestamps=1 
+   maxconnections=256
 
    
    17. press ctrl+x, y, enter to save and exit
 
 ***
-    * on the vps server assuning that we built and run the zelcashd use the command (if we are already in zelcash folder- starts with ~/zelcash#) cd (Now starts with ~#) (if we run the daemon) 
-     ./src/zelcash-cli stop
+*on the vps server assuning that we built and run the zelcashd use the command (if we are already in zelcash folder- starts with ~/zelcash#) cd (Now starts with ~#) (if we run the daemon) 
+    17. ./src/zelcash-cli stop
 
     18. sudo apt-get install nano
 
     19. sudo nano ~/.zelcash/zelcash.conf
 
     20. using the arrow move below the last line and copy/paste this:
-    rpcuser=type a random long username 
-     rpcpassword=type a random long password 
-    rpcallowip=127.0.0.1 
+
     zelnode=1 
-    zelnodeprivkey=your key from step 1 
-    listen=1 
-    server=1 
-    daemon=1 
+    zelnodeprivkey=your key from step 1
     externalip=your server/vps ip 
     bind=your server/vps ip
 
@@ -117,9 +120,13 @@ Save and close the file, .
 
 22. ./src/zelcashd 
 
-* 23. On the control wallet, run the command 
-      zelcash-cli startzelnode alias false [ZelnodeName].
+***
 
+*On the control wallet, run the command 
+   
+   23.   zelcash-cli startzelnode alias false [ZelnodeName].
+
+***
     I f everything was successful, you should see:
 
 "overall": "Successfully started 1 zelnodes, failed to start 0, total 1",
@@ -134,5 +141,13 @@ Save and close the file, .
 
 }]
 
-    On the ZelNode daemon, run the command ./src/zelcash-cli startzelnode local false local false. You should see a successful response.
+***
+
+On the ZelNode daemon, run the command 
+
+   24.   ./src/zelcash-cli startzelnode local false
+
+or
+      ./src/zelcash-cli getzelnodestatus
+. You should see a successful response.
 

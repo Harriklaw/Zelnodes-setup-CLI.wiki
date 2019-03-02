@@ -1,5 +1,36 @@
+**Arguments and commands**
 
-RPC Command Reference
+All command-line options (except for -datadir and -conf) may be specified in a configuration file,
+and all configuration file options may also be specified on the command line. 
+Command-line options override values set in the configuration file.
+The configuration file is a list of setting=value pairs, one per line, 
+with optional comments starting with the # character.
+
+The configuration file is not automatically created; you can create it using your favorite plain-text editor. By default,  *zelcashd* will look for a file named *zelcash.conf* in the */.zelcash* data directory, but both the data directory and the configuration file path may be changed using the *-datadir* and *-conf* command-line arguments.
+**Platform**/**Path to data folder**/**Typical path to configuration file**
+
+**Linux** 
+        ~/ 	
+         /home/username/.zelcash/zelcash.conf
+
+**macOS** 	
+        ~/Library/Application/Support
+         /Users/username/Library/Application Support/zelcash/zelcash.conf
+
+**Windows**
+ 	%APPDATA% 	
+
+**(Vista-10)** C:\Users\username\AppData\Roaming\zelcash\dash.conf
+
+**(2000-XP)** 
+         C:\Documents and Settings\username\Application
+         Data\zelcash\dash.conf
+
+Note: if running zelcash in testnet mode, the sub-folder testnet6 will be appended to the data directory automatically.
+
+****************************
+
+**RPC Command Reference**
 Zelcash console/RPC command list (v0.8.6)
 
 addmultisigaddress <nrequired> <‘[“key”,”key”]’> [account]

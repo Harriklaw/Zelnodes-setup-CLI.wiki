@@ -95,7 +95,7 @@ getwork [data]
     “hash1” : formatted hash buffer for second hash (DEPRECATED)
     “target” : little endian hash target
     If [data] is specified, tries to solve the block and returns true if it was successful. 
-importprivkey <bitcoinprivkey> [label] [rescan=true]
+importprivkey <zelcashprivkey> [label] [rescan=true]
     Adds a private key (as returned by dumpprivkey) to your wallet. 
 keypoolrefill
     Fills the keypool. 
@@ -168,7 +168,7 @@ submitblock <hex data> [optional-params-obj]
     Attempts to submit new block to network.
     See https://en.bitcoin.it/wiki/BIP_0022 for full specification. 
 validateaddress <zelcashaddress>
-    Return information about <bitcoinaddress>. 
+    Return information about <zelcashaddress>. 
 verifymessage <zelcashaddress> <signature> <message>
     Verify a signed message 
 

@@ -1,0 +1,302 @@
+
+
+* *createzelnodebroadcast "command" ( "alias")*
+
+Creates a zelnode broadcast message for one or all zelnodes configured in zelnode.conf
+
+
+Arguments:
+1. "command"      (string, required) "alias" for single zelnode, "all" for all zelnodes
+2. "alias"        (string, required if command is "alias") Alias of the zelnode
+
+Result (all):
+{
+  "overall": "xxx",        (string) Overall status message indicating number of successes.
+  "detail": [                (array) JSON array of broadcast objects.
+    {
+      "alias": "xxx",      (string) Alias of the zelnode.
+      "success": true|false, (boolean) Success status.
+      "hex": "xxx"         (string, if success=true) Hex encoded broadcast message.
+      "error_message": "xxx"   (string, if success=false) Error message, if any.
+    }
+    ,...
+  ]
+}
+
+Result (alias):
+{
+  "alias": "xxx",      (string) Alias of the zelnode.
+  "success": true|false, (boolean) Success status.
+  "hex": "xxx"         (string, if success=true) Hex encoded broadcast message.
+  "error_message": "xxx"   (string, if success=false) Error message, if any.
+
+
+* *createzelnodekey*
+
+Create a new zelnode private key
+
+Result:
+"key"    (string) Zelnode private key
+
+* *decodezelnodebroadcast* *"hexstring"*
+
+Command to decode zelnode broadcast messages
+
+Argument:
+1. "hexstring"        (string) The hex encoded zelnode broadcast message
+
+Result:
+{
+  "vin": "xxxx"                (string) The unspent output which is holding the zelnode collateral
+  "addr": "xxxx"               (string) IP address of the zelnode
+  "pubkeycollateral": "xxxx"   (string) Collateral address's public key
+  "pubkeyzelnode": "xxxx"   (string) Zelnode's public key
+  "vchsig": "xxxx"             (string) Base64-encoded signature of this message (verifiable via pubkeycollateral)
+  "sigtime": "nnn"             (numeric) Signature timestamp
+  "protocolversion": "nnn"     (numeric) Zelnodes's protocol version
+  "lastping" : {                 (object) JSON object with information about the zelnode's last ping
+      "vin": "xxxx"            (string) The unspent output of the zelnode which is signing the message
+      "blockhash": "xxxx"      (string) Current chaintip blockhash minus 12
+      "sigtime": "nnn"         (numeric) Signature time for this ping
+      "vchsig": "xxxx"         (string) Base64-encoded signature of this ping (verifiable via pubkeyzelnode)
+}
+
+
+
+* *getnodebenchmarks*
+
+Command to test node benchmarks
+
+* *getzelnodecount*
+
+Get zelnode count values
+Result:
+{
+  "total": n,        (numeric) Total zelnodes
+  "stable": n,       (numeric) Stable count
+  "enabled": n,      (numeric) Enabled zelnodes
+  "inqueue": n       (numeric) Zelnodes in queue
+
+* *getzelnodeoutputs*
+
+Print all zelnode transaction outputs
+
+Result:
+[
+  {
+    "txhash": "xxxx",    (string) output transaction hash
+    "outputidx": n       (numeric) output index number
+  }
+  ,...
+]
+
+* *getzelnodescores ( blocks )*
+
+Print list of winning zelnodes by score
+
+Arguments:
+1. blocks      (numeric, optional) Show the last n blocks (default 10)
+
+Result:
+{
+  xxxx: "xxxx"   (numeric : string) Block height : Zelnode hash
+  ,...
+}
+
+* *getzelnodestatus*
+
+Print zelnode status
+
+Result:
+{
+  "txhash": "xxxx",      (string) Collateral transaction hash
+  "outputidx": n,        (numeric) Collateral transaction output index number
+  "netaddr": "xxxx",     (string) Zelnode network address
+  "addr": "xxxx",        (string) ZEL address for zelnode payments
+  "status": "xxxx",      (string) Zelnode status
+  "message": "xxxx"      (string) Zelnode status message
+}
+
+* *getzelnodewinners ( blocks "filter" )*
+
+Print the zelnode winners for the last n blocks
+
+Arguments:
+1. blocks      (numeric, optional) Number of previous blocks to show (default: 10)
+2. filter      (string, optional) Search filter matching ZN address
+
+Result (single winner):
+[
+  {
+    "nHeight": n,           (numeric) block height
+    "winner": {
+      "address": "xxxx",    (string) ZEL ZN Address
+      "nVotes": n,          (numeric) Number of votes for winner
+    }
+  }
+  ,...
+]
+
+Result (multiple winners):
+[
+  {
+    "nHeight": n,           (numeric) block height
+    "winner": [
+      {
+        "address": "xxxx",  (string) ZEL ZN Address
+        "nVotes": n,        (numeric) Number of votes for winner
+      }
+      ,...
+    ]
+  }
+  ,...
+]
+
+* *listzelnodeconf ( "filter" )*
+
+Print zelnode.conf in JSON format
+
+Arguments:
+1. "filter"    (string, optional) Filter search text. Partial match on alias, address, txHash, or status.
+
+Result:
+[
+  {
+    "alias": "xxxx",        (string) zelnode alias
+    "address": "xxxx",      (string) zelnode IP address
+    "privateKey": "xxxx",   (string) zelnode private key
+    "txHash": "xxxx",       (string) transaction hash
+    "outputIndex": n,       (numeric) transaction output index
+    "status": "xxxx"        (string) zelnode status
+  }
+  ,...
+]
+
+* *listzelnodes ( "filter" )*
+
+Get a ranked list of zelnodes
+
+Arguments:
+1. "filter"    (string, optional) Filter search text. Partial match by txhash, status, or addr.
+
+Result:
+[
+  {
+    "rank": n,           (numeric) Zelnode Rank (or 0 if not enabled)
+    "txhash": "hash",  (string) Collateral transaction hash
+    "outidx": n,         (numeric) Collateral transaction output index
+    "pubkey": "key",   (string) Zelnode public key used for message broadcasting
+    "status": s,         (string) Status (ENABLED/EXPIRED/REMOVE/etc)
+    "addr": "addr",    (string) Zelnode ZEL address
+    "version": v,        (numeric) Zelnode protocol version
+    "lastseen": ttt,     (numeric) The time in seconds since epoch (Jan 1 1970 GMT) of the last seen
+    "activetime": ttt,   (numeric) The time in seconds since epoch (Jan 1 1970 GMT) zelnode has been active
+    "lastpaid": ttt,     (numeric) The time in seconds since epoch (Jan 1 1970 GMT) zelnode was last paid
+    "tier": "type",    (string) Tier (BASIC/SUPER/BAMF)
+    "ip": "address"    (string) IP address
+  }
+  ,...
+]
+
+* *relayzelnodebroadcast "hexstring"*
+
+Command to relay zelnode broadcast messages
+
+Arguments:
+1. "hexstring"        (string) The hex encoded zelnode broadcast message
+
+* *spork "name" ( value )*
+
+Return spork values or their active state.
+
+Arguments:
+1. "name"        (string, required)  "show" to show values, "active" to show active state.
+                       When set up as a spork signer, the name of the spork can be used to update it's value.
+2. value           (numeric, required when updating a spork) The new value for the spork.
+
+Result (show):
+{
+  "spork_name": nnn      (key/value) Key is the spork name, value is it's current value.
+  ,...
+}
+
+Result (active):
+{
+  "spork_name": true|false      (key/value) Key is the spork name, value is a boolean for it's active state.
+  ,...
+}
+
+Result (name):
+ "success|failure"       (string) Wither or not the update succeeded.
+
+
+* *startzelnode "local|all|missing|disabled|alias" lockwallet ( "alias" )*
+
+Attempts to start one or more zelnode(s)
+
+Arguments:
+1. set         (string, required) Specify which set of zelnode(s) to start.
+2. lockwallet  (boolean, required) Lock wallet after completion.
+3. alias       (string) Zelnode alias. Required if using 'alias' as the set.
+
+Result: (for 'local' set):
+"status"     (string) Zelnode status message
+
+Result: (for other sets):
+{
+  "overall": "xxxx",     (string) Overall status message
+  "detail": [
+    {
+      "node": "xxxx",    (string) Node name or alias
+      "result": "xxxx",  (string) 'success' or 'failed'
+      "error": "xxxx"    (string) Error message, if failed
+    }
+    ,...
+  ]
+}
+
+* *zelnodecurrentwinner*
+
+Get current zelnode winner
+
+Result:
+{
+  "protocol": xxxx,        (numeric) Protocol version
+  "txhash": "xxxx",      (string) Collateral transaction hash
+  "pubkey": "xxxx",      (string) ZN Public key
+  "lastseen": xxx,       (numeric) Time since epoch of last seen
+  "activeseconds": xxx,  (numeric) Seconds ZN has been active
+}
+
+* *zelnodedebug*
+
+Print zelnode status
+
+Result:
+"status"     (string) Zelnode status message
+
+* *znsync "status|reset"*
+
+Returns the sync status or resets sync.
+
+Arguments:
+1. "mode"    (string, required) either 'status' or 'reset'
+
+Result ('status' mode):
+{
+  "IsBlockchainSynced": true|false,    (boolean) 'true' if blockchain is synced
+  "lastZelnodeList": xxxx,        (numeric) Timestamp of last ZN list message
+  "lastZelnodeWinner": xxxx,      (numeric) Timestamp of last ZN winner message
+  "lastFailure": xxxx,           (numeric) Timestamp of last failed sync
+  "nCountFailures": n,           (numeric) Number of failed syncs (total)
+  "sumZelnodeList": n,        (numeric) Number of ZN list messages (total)
+  "sumZelnodeWinner": n,      (numeric) Number of ZN winner messages (total)
+  "countZelnodeList": n,      (numeric) Number of ZN list messages (local)
+  "countZelnodeWinner": n,    (numeric) Number of ZN winner messages (local)
+  "RequestedZelnodeAssets": n, (numeric) Status code of last sync phase
+  "RequestedZelnodeAttempt": n, (numeric) Status code of last sync attempt
+}
+
+Result ('reset' mode):
+"status"     (string) 'success'
+

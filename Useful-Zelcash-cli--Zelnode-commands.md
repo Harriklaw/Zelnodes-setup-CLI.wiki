@@ -28,8 +28,7 @@ Create a new zelnode private key
 
 Get zelnode count values
 
-* **listzelnodes**
-listzelnodes ( "filter" )
+* **listzelnodes ( "filter" )**
 
 Get a ranked list of zelnodes
 

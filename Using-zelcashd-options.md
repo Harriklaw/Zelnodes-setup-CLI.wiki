@@ -93,6 +93,8 @@ Options:
        Maintain a full transaction index, used by the getrawtransaction rpc
        call (default: 0)
 
+***
+
 Connection options:
 
   -addnode=<ip>

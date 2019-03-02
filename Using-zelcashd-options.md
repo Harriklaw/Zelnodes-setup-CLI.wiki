@@ -3,7 +3,7 @@ Open a new terminal,
 you can start the zelcash daemon entering first to 
 the command directory of the zelashd file
    
- * cd zelcash
+    cd zelcash
 
 and running the daemon with
 

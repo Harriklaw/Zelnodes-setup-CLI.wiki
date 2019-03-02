@@ -1,5 +1,5 @@
-### Zelnodes-setup-CLI
-# How to setup zelnodes on linux using cli
+# Zelnodes-setup-CLI
+### How to setup zelnodes on linux using cli
 
 ***
 
@@ -79,7 +79,7 @@ for stopping the daemon
 ## Skip steps 10-16 if you prefer zelmate or zelcore as control wallet
 
 ## For setup using cli as control wallet,follow 10-16
-# On your control wallet run on a new terminal:
+### On your control wallet run on a new terminal:
 
     10.  cd zelcash
     11.  ./src/zelcash-cli createzelnodekey
@@ -112,7 +112,7 @@ There are spaces between the brackets. Call your [ZelnodeName] anything you want
 
 ***
 
-# On your control wallet, run: 
+## On your control wallet, run: 
    
    16. sudo nano ~/.zelcash/zelcash.conf
 
@@ -130,7 +130,7 @@ same as 14 and 15 use the arrow to go down and copy/paste:
 
 ***
 
-# On the vps server assuming that we built and run the zelcashd use the command 
+## On the vps server assuming that we built and run the zelcashd use the command 
 
     17. ./src/zelcash-cli stop
 Continue with,
@@ -160,7 +160,7 @@ requirement for running the zeldaemon properly on zelnode
     sudo apt install sysbench
 
 ***
-* On the control wallet, run the command 
+## On the control wallet, run the command 
 
    
       23. ./src/zelcash-cli startzelnode alias false [ZelnodeName].
@@ -183,7 +183,7 @@ If everything was successful, you should see:
 
 ***
 
-# On the ZelNode daemon, run the command 
+## On the ZelNode daemon, run the command 
 
     24.  ./src/zelcash-cli startzelnode local false
 
@@ -194,9 +194,9 @@ You should see a successful response.
 
 ***
 
-### How to update zelcash
+# How to update zelcash
  
-# Make sure that daemon is NOT running
+### Make sure that daemon is NOT running
 
     1. echo 'deb https://zelcash.github.io/aptrepo/ all main' | sudo tee --append /etc/apt/sources.list.d       /zelcash.list
     gpg --keyserver keyserver.ubuntu.com --recv 4B69CA27A986265D

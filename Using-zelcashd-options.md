@@ -2,9 +2,13 @@
 Open a new terminal,
 you can start the zelcash daemon entering first to 
 the command directory of the zelashd file
-    * cd zelcash
+   
+ * cd zelcash
+
 and running the daemon with
+
     ./src/zelcashd
+
 You can use these options for zelcashd. 
 Using the "-" is necessary for every option
 

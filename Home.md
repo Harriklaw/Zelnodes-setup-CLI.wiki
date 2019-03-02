@@ -192,3 +192,21 @@ or
     25.  ./src/zelcash-cli getzelnodestatus
 You should see a successful response.
 
+***
+
+### How to update zelcash
+ 
+# Make sure that daemon is NOT running
+
+    1. echo 'deb https://zelcash.github.io/aptrepo/ all main' | sudo tee --append /etc/apt/sources.list.d       /zelcash.list
+    gpg --keyserver keyserver.ubuntu.com --recv 4B69CA27A986265D
+    gpg --export 4B69CA27A986265D | sudo apt-key add -
+
+    2. sudo apt-get update
+    sudo apt-get install zelcash
+
+    3. rm -f ~/zelcash/src/zelcashd
+    rm -f ~/zelcash/src/zelcash-cli
+
+    4. cp /usr/local/bin/zelcash-cli ~/zelcash/src/
+    cp /usr/local/bin/zelcashd ~/zelcash/src/

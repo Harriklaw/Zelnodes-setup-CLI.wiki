@@ -71,7 +71,7 @@ getinfo
 getmininginfo
     Returns an object containing mining-related information. 
 getnewaddress [account]
-    Returns a new Bitcoin address for receiving payments. If [account] is specified (recommended), it is added to the address book so payments received with the address will be credited to [account]. 
+    Returns a new zelcash address for receiving payments. If [account] is specified (recommended), it is added to the address book so payments received with the address will be credited to [account]. 
 getpeerinfo
     Returns data about each connected network node. 
 getrawmempool
@@ -80,8 +80,8 @@ getrawtransaction <txid> [verbose=0]
     If verbose=0, returns a string that is serialized, hex-encoded data for <txid>. If verbose is non-zero, returns an Object with information about <txid>. 
 getreceivedbyaccount <account> [minconf=1]
     Returns the total amount received by addresses with <account> in transactions with at least [minconf] confirmations. 
-getreceivedbyaddress <bitcoinaddress> [minconf=1]
-    Returns the total amount received by <bitcoinaddress> in transactions with at least [minconf] confirmations. 
+getreceivedbyaddress <zelcashaddress> [minconf=1]
+    Returns the total amount received by <zelcashaddress> in transactions with at least [minconf] confirmations. 
 gettransaction <txid>
     Get detailed information about in-wallet transaction <txid> 
 gettxout <txid> <n> [includemempool=true]
@@ -133,22 +133,22 @@ lockunspent unlock? [array-of-Objects]
     Updates list of temporarily unspendable outputs. 
 move <fromaccount> <toaccount> <amount> [minconf=1] [comment]
     Move from one account in your wallet to another. 
-sendfrom <fromaccount> <tobitcoinaddress> <amount> [minconf=1] [comment] [comment-to]
+sendfrom <fromaccount> <tozelcashaddress> <amount> [minconf=1] [comment] [comment-to]
     <amount> is a real and is rounded to the nearest 0.00000001 
 sendmany <fromaccount> {address:amount,…} [minconf=1] [comment]
     amounts are double-precision floating point numbers 
 sendrawtransaction <hex string>
     Submits raw transaction (serialized, hex-encoded) to local node and network. 
-sendtoaddress <bitcoinaddress> <amount> [comment] [comment-to]
+sendtoaddress <zelcashaddress> <amount> [comment] [comment-to]
     <amount> is a real and is rounded to the nearest 0.00000001 
-setaccount <bitcoinaddress> <account>
+setaccount <zelcashaddress> <account>
     Sets the account associated with the given address. 
 setgenerate <generate> [genproclimit]
     <generate> is true or false to turn generation on or off.
     Generation is limited to [genproclimit] processors, -1 is unlimited. 
 settxfee <amount>
     <amount> is a real and is rounded to the nearest 0.00000001 
-signmessage <bitcoinaddress> <message>
+signmessage <zelcashaddress> <message>
     Sign a message with the private key of an address 
 signrawtransaction <hex string> [{“txid”:txid,”vout”:n,”scriptPubKey”:hex,”redeemScript”:hex},…] [<privatekey1>,…] [sighashtype=”ALL”]
     Sign inputs for raw transaction (serialized, hex-encoded).
@@ -162,20 +162,15 @@ signrawtransaction <hex string> [{“txid”:txid,”vout”:n,”scriptPubKey�
     hex : raw transaction with signature(s) (hex-encoded string)
     complete : 1 if transaction has a complete set of signature (0 if not) 
 stop
-    Stop Bitcoin server. 
+    Stop zelcash server. 
 submitblock <hex data> [optional-params-obj]
     [optional-params-obj] parameter is currently ignored.
     Attempts to submit new block to network.
     See https://en.bitcoin.it/wiki/BIP_0022 for full specification. 
-validateaddress <bitcoinaddress>
+validateaddress <zelcashaddress>
     Return information about <bitcoinaddress>. 
-verifymessage <bitcoinaddress> <signature> <message>
+verifymessage <zelcashaddress> <signature> <message>
     Verify a signed message 
 
-Search for:
-Recent Posts
 
-    New reference material for Bitcoin
-    Raffle picker page updated
-    wordpress.com to take Bitcoin
 
